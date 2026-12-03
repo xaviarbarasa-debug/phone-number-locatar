@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #222;
+        }
+
+        header {
+            background: #102a43;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: #dbeafe;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            color: #102a43;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            padding: 14px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        .about {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        footer {
+            background: #102a43;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>MY WEBSITE</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Welcome to My Website</h1>
+
+        <p>Building modern websites with HTML, CSS and JavaScript.</p>
+
+        <button onclick="welcome()">Get Started</button>
+
+        <p id="message"></p>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>This is my first professional website project.</p>
+    </section>
+
+    <section class="about" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: example@email.com</p>
+    </section>
+
+    <footer>
+        <p>Copyright 2026 My Website</p>
+    </footer>
+
+    <script>
+        function welcome() {
+            document.getElementById("message").textContent =
+                "Congratulations! Your website is working!";
+        }
+    </script>
+
+</body>
+</html>
+
